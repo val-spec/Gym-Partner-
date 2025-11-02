@@ -1,0 +1,50 @@
+{
+    "user1@gym.com": {
+        "email": "user1@gym.com",
+        "name": "John Doe",
+        "slot": "Morning",
+        "is_admin": false,
+        "workouts": [
+            {
+                "date": "2025-11-01",
+                "exercises": [
+                    {
+                        "name": "Squats",
+                        "sets": 3,
+                        "reps": 12,
+                        "weight": 50
+                    }
+                ]
+            }
+        ],
+        "workout_plan": [
+            "Running",
+            "Push Ups",
+            "Plank",
+            "Walking",
+            "Bodyweight Circuit",
+            "Swimming"
+        ]
+    },
+    "admin@gym.com": {
+        "email": "admin@gym.com",
+        "name": "Coach Sam",
+        "slot": "Evening",
+        "is_admin": true,
+        "workouts": [],
+        "workout_plan": []
+    },
+    "chidu@gym.com": {
+        "email": "chidu@gym.com",
+        "name": "chidu",
+        "slot": "morning",
+        "is_admin": false,
+        "workouts": [
+            {
+                "date": "2025-11-01",
+                "exercises": []
+            }
+        ],
+        "workout_plan": []
+    }
+}
